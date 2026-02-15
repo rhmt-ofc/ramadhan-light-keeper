@@ -1,0 +1,17 @@
+{
+  "name": "Ramadhan Lantern",
+  "short_name": "Lantern",
+  "description": "Catatan Ibadah Harian Ramadhan",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#4F6F52",
+  "background_color": "#DDEB9D",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "64x64",
+      "type": "image/x-icon"
+    }
+  ]
+}
